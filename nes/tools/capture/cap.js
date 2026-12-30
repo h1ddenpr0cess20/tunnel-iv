@@ -1,7 +1,7 @@
 import * as GFX from 'madness-engine/gfx';
 import { createStage } from 'madness-engine/stage';
-import { createElectricCar, createFreighter } from 'madness-engine/vehicles';
-import { wheelKit } from 'madness-engine/vehicles/parts';
+import { createElectricCar, createFreighter } from 'madness-classics/vehicles';
+import { wheelKit } from 'madness-classics/vehicles/parts';
 import { createRobots } from '../src/scene/robots.js';
 import { moundGeometry, snowMaterial } from '../src/scene/shapes.js';
 
